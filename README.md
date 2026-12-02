@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile. I use this space to share my research, teaching resources, open-source applications, and software development work.
 
-* 💻 **Research Repositories:** [Onspatial](https://github.com/onspatial)
+* 💻 **Research Repositories:** [OnSpatial](https://github.com/onspatial)
 * 📚 **Teaching Repositories:** [OnTeaching](https://github.com/onteaching)
 * 🧰 **Applications Repositories:** [OnApplications](https://github.com/onapplications)
 * 🎓 **Google Scholar:** [Hossein Amiri](https://scholar.google.com/citations?user=dy14xQMAAAAJ)
